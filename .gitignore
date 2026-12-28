@@ -1,2 +1,7 @@
 node_modules/
 data/*.json
+
+# Local environment files
+.env
+.env.*
+!.env.example
